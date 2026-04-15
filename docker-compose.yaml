@@ -5,6 +5,8 @@ services:
       - "80761:8010"
     environment:
       MINERU_API_KEY: ${MINERU_API_KEY:-}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      DASHSCOPE_BASE_URL: ${DASHSCOPE_BASE_URL:-https://dashscope.aliyuncs.com/compatible-mode/v1}
     volumes:
       - zld-data:/app/data
 
