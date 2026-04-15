@@ -1,0 +1,146 @@
+[
+  {
+    "region_id": 1,
+    "label": "header_basic",
+    "bbox": {
+      "x0_pt": 16.439999999999998,
+      "top_pt": 28.29,
+      "x1_pt": 677.14,
+      "bottom_pt": 111.13
+    },
+    "block_count": 5,
+    "sample_text": "品名：天问礼品粽背标 盒型：/ 成品尺寸： 材质："
+  },
+  {
+    "region_id": 2,
+    "label": "header_rules",
+    "bbox": {
+      "x0_pt": 585.17,
+      "top_pt": 28.08,
+      "x1_pt": 1198.74,
+      "bottom_pt": 107.5
+    },
+    "block_count": 7,
+    "sample_text": "日期：����-��-�� 设计比例：�:� 字体大小规范 常规内容最小高度:�mm"
+  },
+  {
+    "region_id": 3,
+    "label": "workflow_notes",
+    "bbox": {
+      "x0_pt": 1184.47,
+      "top_pt": 95.47,
+      "x1_pt": 1361.05,
+      "bottom_pt": 501.32
+    },
+    "block_count": 10,
+    "sample_text": "诸老大产品包装签稿流程 设计师 字体、索材、元素可商用，没有涉及 侵权，对最终的整体视觉呈现负责。"
+  },
+  {
+    "region_id": 4,
+    "label": "version_info",
+    "bbox": {
+      "x0_pt": 118.02000000000001,
+      "top_pt": 144.61,
+      "x1_pt": 226.92,
+      "bottom_pt": 182.38
+    },
+    "block_count": 1,
+    "sample_text": "版本号（Version"
+  },
+  {
+    "region_id": 5,
+    "label": "upper_main",
+    "bbox": {
+      "x0_pt": 254.8,
+      "top_pt": 299.7,
+      "x1_pt": 847.25,
+      "bottom_pt": 556.2
+    },
+    "block_count": 140,
+    "sample_text": "食品名称：天问礼品粽（粽子/草木灰咸鸭蛋） 品种 产品类别 规格"
+  },
+  {
+    "region_id": 6,
+    "label": "cooking_box",
+    "bbox": {
+      "x0_pt": 514.44,
+      "top_pt": 572.33,
+      "x1_pt": 858.42,
+      "bottom_pt": 669.02
+    },
+    "block_count": 6,
+    "sample_text": "粽子食用方法：水煮加热法 ➀拆除包装后，将粽子放入沸水中（水量浸没粽子）； ➁常压下，待水沸腾��-��分钟，直至粽子煮透； ➂去除扎线，剥开粽叶即可食用；"
+  },
+  {
+    "region_id": 7,
+    "label": "seal_mark",
+    "bbox": {
+      "x0_pt": 660.74,
+      "top_pt": 549.39,
+      "x1_pt": 789.99,
+      "bottom_pt": 659.0
+    },
+    "block_count": 23,
+    "sample_text": "每���克（g） NRV% ��% 能量"
+  },
+  {
+    "region_id": 8,
+    "label": "nutrition_table",
+    "bbox": {
+      "x0_pt": 252.74,
+      "top_pt": 506.22,
+      "x1_pt": 962.71,
+      "bottom_pt": 685.32
+    },
+    "block_count": 87,
+    "sample_text": "�% �% �毫克（mg） �毫克（mg）"
+  },
+  {
+    "region_id": 9,
+    "label": "lower_left_details",
+    "bbox": {
+      "x0_pt": 254.8,
+      "top_pt": 656.14,
+      "x1_pt": 494.34,
+      "bottom_pt": 717.63
+    },
+    "block_count": 7,
+    "sample_text": "产品标准代号：Q/QYDP ����S 空咸鸭蛋漏气、胀袋、变质请勿食用 食用方法：本品为熟制品,开袋去壳即食。冬季加热出油后"
+  },
+  {
+    "region_id": 10,
+    "label": "date_box",
+    "bbox": {
+      "x0_pt": 664.63,
+      "top_pt": 666.79,
+      "x1_pt": 760.53,
+      "bottom_pt": 726.25
+    },
+    "block_count": 2,
+    "sample_text": "生产日期： 保质期到期日："
+  },
+  {
+    "region_id": 11,
+    "label": "bottom_title",
+    "bbox": {
+      "x0_pt": 257.2,
+      "top_pt": 718.22,
+      "x1_pt": 968.85,
+      "bottom_pt": 765.91
+    },
+    "block_count": 1,
+    "sample_text": "食品名称：卜居礼品粽（粽子/草木灰咸鸭蛋/低糖原味绿豆糕）净含量：�.��千克(粽子：���克×�＋���克×�，草木灰咸鸭蛋：��克×�，低糖原味绿豆糕：��克×�）"
+  },
+  {
+    "region_id": 12,
+    "label": "unassigned",
+    "bbox": {
+      "x0_pt": 17.490000000000002,
+      "top_pt": 71.23,
+      "x1_pt": 1068.34,
+      "bottom_pt": 533.74
+    },
+    "block_count": 70,
+    "sample_text": "字体高度:＞�mm 字体高度:＞�mm ���mm(宽)×���mm(高) /"
+  }
+]
